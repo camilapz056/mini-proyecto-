@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Bienvenido</h1>
+        <h2 id="bienvenida"></h2>
+        <p>Has iniciado sesión correctamente</p>
+        <button id="cerrarSesion">Cerrar sesión</button>
+    </div>
+    <div class="contenedor">
+        <h2>Registro de Mascotas</h2>
+
+        <form id="formMascota" novalidate>
+            <input type="text" name="nombreMascota" placeholder="Nombre de la mascota">
+
+            <select name="especie">
+                <option value="">Especie</option>
+                <option>Perro</option>
+                <option>Gato</option>
+                <option>Ave</option>
+                <option>Conejo</option>
+                <option>Otro</option>
+            </select>
+
+            <input type="text" name="raza" placeholder="Raza">
+
+            <fieldset>
+                <legend>Sexo</legend>
+                <label><input type="radio" name="sexo" value="Macho"> Macho</label>
+                <label><input type="radio" name="sexo" value="Hembra"> Hembra</label>
+            </fieldset>
+
+            <input type="date" name="fechaNacimiento">
+            <input type="number" name="peso" placeholder="Peso (kg)" step="0.1" min="0">
+            <input type="text" name="color" placeholder="Color">
+
+            <select name="tamano">
+                <option value="">Tamaño</option>
+                <option>Pequeño</option>
+                <option>Mediano</option>
+                <option>Grande</option>
+            </select>
+
+            <fieldset>
+                <legend>¿Esterilizado?</legend>
+                <label><input type="radio" name="esterilizado" value="Sí"> Sí</label>
+                <label><input type="radio" name="esterilizado" value="No"> No</label>
+            </fieldset>
+
+            <select name="vacunas">
+                <option value="">Vacunas</option>
+                <option>Al día</option>
+                <option>Incompletas</option>
+                <option>Ninguna</option>
+            </select>
+
+            <input type="text" name="microchip" placeholder="N° de microchip">
+            <input type="text" name="nombreDueno" placeholder="Nombre del dueño">
+            <input type="text" name="documento" placeholder="Documento del dueño">
+            <input type="tel" name="telefono" placeholder="Teléfono">
+            <input type="email" name="correo" placeholder="Correo">
+            <input type="text" name="direccion" placeholder="Dirección">
+            <textarea name="observaciones" placeholder="Observaciones"></textarea>
+
+            <p id="error" style="color:red"></p>
+            <button type="submit">Registrar</button>
+        </form>
+
+        <h2>Mascotas registradas</h2>
+        <div id="registros"></div>
+    </div>
+    <script src="js/inicio.js"></script>
+</body>
+</html>
